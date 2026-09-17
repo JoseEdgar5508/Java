@@ -3,12 +3,13 @@ package secao17;
 public class POO {
     
     public static void main(String[] args) {
-        // Criar classe foi a criação de Carro.java
+        // 1 - Criar classe
+        // criação de Carro.java
 
-        // Aula de agora, instanciar a classe
+        // 2 - Instanciar a classe
         Carro fusca = new Carro();
 
-        // Acessar props e métodos sintaxe
+        // Acessar props e métodos sintaxe:
         // NOMEOBJETO.PROP e NOMEOBJETO.METODO()
         fusca.marca = "VW";
         fusca.modelo = "Fusca";
@@ -17,14 +18,12 @@ public class POO {
         fusca.acelerar();
         fusca.exibirInfo();
 
-        Carro gol = new Carro();
+        Carro carro2 = new Carro();
 
-        gol.marca = "VW";
-        gol.modelo = "Gol";
-        gol.ano = 2010;
+        carro2.marca = "Fiat";
+        carro2.modelo = "Fusca";
 
-        gol.acelerar();
-        gol.exibirInfo();
+        carro2.exibirInfo();
 
         System.out.println("---------------------------------------------");
 
@@ -103,12 +102,6 @@ public class POO {
         meuLivro2.exibirInfo();
 
         System.out.println("---------------------------------------------");
-
-        
-
-
-
-
 
     }
 }
