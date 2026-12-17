@@ -1,4 +1,4 @@
-package Faculdade.Exercício3;
+package faculdade.exercício3;
 import java.util.Scanner;
 /*5- Escreva um programa em Java para ler um valor inicial A e imprimir a sequência
 de valores do cálculo de A! (fatorial) e o seu resultado. */

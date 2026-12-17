@@ -1,4 +1,4 @@
-package Faculdade.Exercício3;
+package faculdade.exercício3;
 import java.util.Scanner;
 /*9- Faça um programa que repita as seguintes instruções: receber dois números; exibir
 a soma, subtração, multiplicação e divisão entre eles; e perguntar se o usuário deseja

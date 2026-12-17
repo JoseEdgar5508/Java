@@ -1,4 +1,4 @@
-package Faculdade.Exercício2;
+package faculdade.exercício2;
 import java.util.Scanner;
 
 public class ex2 {

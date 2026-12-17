@@ -1,4 +1,4 @@
-package Faculdade.Exercício3;
+package faculdade.exercício3;
 /*2- Faça um programa em Java que gera e exibe os números inteiros pares de 30 até 1. */
 
 public class ex2 {

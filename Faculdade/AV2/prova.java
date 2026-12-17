@@ -1,4 +1,4 @@
-package Faculdade.AV2;
+package faculdade.av2;
 
 import java.util.ArrayList;
 

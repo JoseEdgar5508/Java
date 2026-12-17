@@ -1,4 +1,4 @@
-package Faculdade.Exercício3;
+package faculdade.exercício3;
 import java.util.Scanner;
 /*7- Faça um programa que sempre repetirá a frase "Você não sabe a senha! =P"
 enquanto o usuário não digitar a senha "naodigo". */

@@ -1,4 +1,4 @@
-package Faculdade.aula4;
+package faculdade.aula4;
 
 public class exemplo {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package Faculdade.Exercício3;
+package faculdade.exercício3;
 import java.util.Scanner;
 /*6- Faça um programa para receber do usuário, repetidamente, vários números inteiros;
 cada número deve ser escrito no console e o processo se repete até que o número zero

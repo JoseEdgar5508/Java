@@ -1,4 +1,4 @@
-package Faculdade.Exercício3;
+package faculdade.exercício3;
 import java.util.Scanner;
 /*4- Faça um programa que receba a idade de 10 pessoas e informa a maior idade. */
 

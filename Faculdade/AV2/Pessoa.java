@@ -1,4 +1,4 @@
-package Faculdade.AV2;
+package faculdade.av2;
 
 public class Pessoa {
     private String nome;

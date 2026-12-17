@@ -1,4 +1,4 @@
-package Faculdade.Exercício3;
+package faculdade.exercício3;
 /*1- Faça um programa que escreve lado a lado os números entre 0 e 300. */
 
 public class ex1 {

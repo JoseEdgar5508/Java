@@ -1,4 +1,4 @@
-package Faculdade.Exercício3;
+package faculdade.exercício3;
 import java.util.Scanner;
 /*3- Escreva um programa em Java que recebe 10 números do usuário e em seguida
 calcula e exibe a média dos números. */

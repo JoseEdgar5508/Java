@@ -1,4 +1,4 @@
-package Faculdade.aula6;
+package faculdade.aula6;
 import java.util.Scanner;
 /*Faça um programa que recebe dois números 
 digitados pelo usuário e calcule a soma, subtração, 

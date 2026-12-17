@@ -1,4 +1,4 @@
-package Faculdade.aula2;
+package faculdade.aula2;
 import java.time.LocalDate;
 import java.util.Scanner;
 

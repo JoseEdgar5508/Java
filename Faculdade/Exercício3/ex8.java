@@ -1,4 +1,4 @@
-package Faculdade.Exercício3;
+package faculdade.exercício3;
 import java.util.Scanner;
 /*8- Faça um programa que receba e conte votos para a seguinte enquete: “Você quer
 ter aula na quarta-feira de cinzas?”. Caso o eleitor digite 1, seu voto será SIM; Caso
